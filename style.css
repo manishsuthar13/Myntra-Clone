@@ -1,0 +1,56 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index: 1000;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+#navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+#navbar img{
+    height: 50px;
+}
+#navbar ul{
+    list-style: none;
+}
+#navbar ul li{
+    display: inline-block;
+    margin: 20px;
+}
+#searchBox{
+    width: 500px;
+    height: 30px;
+    background-color: rgb(243, 243, 243);   
+    padding-left: 40px; 
+    border: none;
+    outline: none; 
+}
+.search-icon{
+    position: absolute;
+    left: 780px;
+
+}
+#category{
+    font-size: small;
+}
+#profile{
+    font-size: smaller;
+}
+#category li sup{
+    color: rgb(231, 43, 43);
+}
+
+#profile p{
+    font-size: smaller;
+}
+
